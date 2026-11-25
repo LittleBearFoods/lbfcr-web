@@ -73,9 +73,21 @@
   footer .wrap { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; }
   footer img { height: 38px; width: auto; }
 
+  .kkband { background: #F6F3EE; border-top: 6px solid #A7BDB1; }
+  .kkband .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+  .kkband img { border-radius: 22px; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 70% center; }
+  .kkband h2 { color: #25282A; }
+  .kkband ul { padding-left: 20px; margin: 0 0 28px; }
+  .kkband li { margin-bottom: 6px; }
+  .kkband .btn { background: #505759; }
+  .kkband .btn:hover { background: #25282A; }
+  .kkband small { display: block; margin-top: 14px; font-size: 14px; opacity: .8; }
+  nav a.tienda { background: #505759; color: #fff; padding: 8px 16px; border-radius: 999px; }
+  nav a.tienda:hover { background: #25282A; color: #fff; }
+
   @media (max-width: 760px) {
-    nav { display: none; }
-    .hero .wrap, .historia .wrap { grid-template-columns: 1fr; }
+    nav a:not(.tienda) { display: none; }
+    .hero .wrap, .historia .wrap, .kkband .wrap { grid-template-columns: 1fr; }
     .historia .oso { max-width: 220px; margin: 0 auto; }
     .cards { grid-template-columns: 1fr; }
     section { padding: 56px 0; }
@@ -92,6 +104,7 @@
       <a href="#productos">Productos</a>
       <a href="#app">App</a>
       <a href="#contacto">Contacto</a>
+      <a class="tienda" href="https://tienda.lbfcr.com">Tienda</a>
     </nav>
   </div>
 </header>
@@ -141,6 +154,23 @@
           <h3>Dónde comprar</h3>
           <p>Escribinos por Instagram y te decimos el punto de venta más cercano.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kkband" id="kit-and-kin">
+    <div class="wrap">
+      <img src="img/tienda/kk/hero-desktop.jpg" alt="Familia en la cama con un niño usando pañal Kit &amp; Kin" width="2400" height="840" loading="lazy">
+      <div>
+        <h2>Kit &amp; Kin llega a Costa Rica</h2>
+        <p>Somos los distribuidores oficiales de Kit &amp; Kin: pañales ecológicos, toallitas biodegradables y skincare para bebé, creados por Emma Bunton en el Reino Unido.</p>
+        <ul>
+          <li>Preventa con 15% de descuento.</li>
+          <li>Entregas a partir del 15 de enero de 2027.</li>
+          <li>Envío gratis en la GAM desde ₡20 000.</li>
+        </ul>
+        <a class="btn" href="https://tienda.lbfcr.com">Ir a la tienda</a>
+        <small>Pagá con tarjeta o SINPE Móvil.</small>
       </div>
     </div>
   </section>

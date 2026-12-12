@@ -71,8 +71,8 @@
 <script>
   // Configuración de Supabase (Project Settings → API). La clave publicable es pública por diseño:
   // la tabla de la lista no se puede leer ni editar; solo se escribe con la función join_waitlist.
-  const SUPABASE_URL = 'PENDIENTE_SUPABASE_URL';          // p. ej. https://xxxx.supabase.co
-  const SUPABASE_KEY = 'PENDIENTE_SUPABASE_PUBLISHABLE_KEY';
+  const SUPABASE_URL = 'https://cbskkgwoftimjelrfgfz.supabase.co';
+  const SUPABASE_KEY = 'sb_publishable_w3ZpFZ463gtSmA5hY_MJXQ_PdQfC0L8';
 
   const params = new URLSearchParams(location.search);
   const ref = (params.get('ref') || '').replace(/[^A-Za-z0-9]/g, '').toUpperCase().slice(0, 20);
